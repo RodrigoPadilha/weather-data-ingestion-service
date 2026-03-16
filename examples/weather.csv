@@ -1,0 +1,13 @@
+city,temperature,temperatureUnit,windSpeed,windSpeedUnit,humidity,timestamp
+São Paulo,25,celsius,5,ms,70,2024-03-07T12:00:00Z
+Rio de Janeiro,30,c,10,kmh,80,2024-03-07T14:00:00Z
+Belo Horizonte,22,celsius,3,ms,65,2024-03-07T15:00:00Z
+Curitiba,18,celsius,4,ms,75,2024-03-07T10:00:00Z
+Porto Alegre,20,c,6,kmh,78,2024-03-07T11:00:00Z
+Salvador,28,celsius,8,ms,82,2024-03-07T16:00:00Z
+Fortaleza,29,c,7,kmh,79,2024-03-07T17:00:00Z
+Recife,27,celsius,5,ms,83,2024-03-07T18:00:00Z
+Brasília,24,c,4,ms,55,2024-03-07T13:00:00Z
+Manaus,31,celsius,2,ms,88,2024-03-07T19:00:00Z
+Campinas,23,c,5,kmh,72,2024-03-08T09:00:00Z
+Santos,26,celsius,6,ms,76,2024-03-08T10:00:00Z

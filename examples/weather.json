@@ -1,0 +1,14 @@
+[
+  {"city":"São Paulo","temperature":25,"temperatureUnit":"celsius","windSpeed":5,"windSpeedUnit":"ms","humidity":70,"timestamp":"2024-03-07T12:00:00Z"},
+  {"city":"Rio de Janeiro","temperature":30,"temperatureUnit":"c","windSpeed":10,"windSpeedUnit":"kmh","humidity":80,"timestamp":"2024-03-07T14:00:00Z"},
+  {"city":"Belo Horizonte","temperature":22,"temperatureUnit":"celsius","windSpeed":3,"windSpeedUnit":"ms","humidity":65,"timestamp":"2024-03-07T15:00:00Z"},
+  {"city":"Curitiba","temperature":18,"temperatureUnit":"celsius","windSpeed":4,"windSpeedUnit":"ms","humidity":75,"timestamp":"2024-03-07T10:00:00Z"},
+  {"city":"Porto Alegre","temperature":20,"temperatureUnit":"c","windSpeed":6,"windSpeedUnit":"kmh","humidity":78,"timestamp":"2024-03-07T11:00:00Z"},
+  {"city":"Salvador","temperature":28,"temperatureUnit":"celsius","windSpeed":8,"windSpeedUnit":"ms","humidity":82,"timestamp":"2024-03-07T16:00:00Z"},
+  {"city":"Fortaleza","temperature":29,"temperatureUnit":"c","windSpeed":7,"windSpeedUnit":"kmh","humidity":79,"timestamp":"2024-03-07T17:00:00Z"},
+  {"city":"Recife","temperature":27,"temperatureUnit":"celsius","windSpeed":5,"windSpeedUnit":"ms","humidity":83,"timestamp":"2024-03-07T18:00:00Z"},
+  {"city":"Brasília","temperature":24,"temperatureUnit":"c","windSpeed":4,"windSpeedUnit":"ms","humidity":55,"timestamp":"2024-03-07T13:00:00Z"},
+  {"city":"Manaus","temperature":31,"temperatureUnit":"celsius","windSpeed":2,"windSpeedUnit":"ms","humidity":88,"timestamp":"2024-03-07T19:00:00Z"},
+  {"city":"Campinas","temperature":23,"temperatureUnit":"c","windSpeed":5,"windSpeedUnit":"kmh","humidity":72,"timestamp":"2024-03-08T09:00:00Z"},
+  {"city":"Santos","temperature":26,"temperatureUnit":"celsius","windSpeed":6,"windSpeedUnit":"ms","humidity":76,"timestamp":"2024-03-08T10:00:00Z"}
+]

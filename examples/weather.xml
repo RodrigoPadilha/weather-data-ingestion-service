@@ -1,0 +1,15 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<weather>
+  <record><city>São Paulo</city><temperature>25</temperature><temperatureUnit>celsius</temperatureUnit><windSpeed>5</windSpeed><windSpeedUnit>ms</windSpeedUnit><humidity>70</humidity><timestamp>2024-03-07T12:00:00Z</timestamp></record>
+  <record><city>Rio de Janeiro</city><temperature>30</temperature><temperatureUnit>c</temperatureUnit><windSpeed>10</windSpeed><windSpeedUnit>kmh</windSpeedUnit><humidity>80</humidity><timestamp>2024-03-07T14:00:00Z</timestamp></record>
+  <record><city>Belo Horizonte</city><temperature>22</temperature><temperatureUnit>celsius</temperatureUnit><windSpeed>3</windSpeed><windSpeedUnit>ms</windSpeedUnit><humidity>65</humidity><timestamp>2024-03-07T15:00:00Z</timestamp></record>
+  <record><city>Curitiba</city><temperature>18</temperature><temperatureUnit>celsius</temperatureUnit><windSpeed>4</windSpeed><windSpeedUnit>ms</windSpeedUnit><humidity>75</humidity><timestamp>2024-03-07T10:00:00Z</timestamp></record>
+  <record><city>Porto Alegre</city><temperature>20</temperature><temperatureUnit>c</temperatureUnit><windSpeed>6</windSpeed><windSpeedUnit>kmh</windSpeedUnit><humidity>78</humidity><timestamp>2024-03-07T11:00:00Z</timestamp></record>
+  <record><city>Salvador</city><temperature>28</temperature><temperatureUnit>celsius</temperatureUnit><windSpeed>8</windSpeed><windSpeedUnit>ms</windSpeedUnit><humidity>82</humidity><timestamp>2024-03-07T16:00:00Z</timestamp></record>
+  <record><city>Fortaleza</city><temperature>29</temperature><temperatureUnit>c</temperatureUnit><windSpeed>7</windSpeed><windSpeedUnit>kmh</windSpeedUnit><humidity>79</humidity><timestamp>2024-03-07T17:00:00Z</timestamp></record>
+  <record><city>Recife</city><temperature>27</temperature><temperatureUnit>celsius</temperatureUnit><windSpeed>5</windSpeed><windSpeedUnit>ms</windSpeedUnit><humidity>83</humidity><timestamp>2024-03-07T18:00:00Z</timestamp></record>
+  <record><city>Brasília</city><temperature>24</temperature><temperatureUnit>c</temperatureUnit><windSpeed>4</windSpeed><windSpeedUnit>ms</windSpeedUnit><humidity>55</humidity><timestamp>2024-03-07T13:00:00Z</timestamp></record>
+  <record><city>Manaus</city><temperature>31</temperature><temperatureUnit>celsius</temperatureUnit><windSpeed>2</windSpeed><windSpeedUnit>ms</windSpeedUnit><humidity>88</humidity><timestamp>2024-03-07T19:00:00Z</timestamp></record>
+  <record><city>Campinas</city><temperature>23</temperature><temperatureUnit>c</temperatureUnit><windSpeed>5</windSpeed><windSpeedUnit>kmh</windSpeedUnit><humidity>72</humidity><timestamp>2024-03-08T09:00:00Z</timestamp></record>
+  <record><city>Santos</city><temperature>26</temperature><temperatureUnit>celsius</temperatureUnit><windSpeed>6</windSpeed><windSpeedUnit>ms</windSpeedUnit><humidity>76</humidity><timestamp>2024-03-08T10:00:00Z</timestamp></record>
+</weather>
